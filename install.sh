@@ -52,6 +52,10 @@ link home/.zshenv     "$HOME/.zshenv"
 link home/.zprofile   "$HOME/.zprofile"
 link home/.tmux.conf  "$HOME/.tmux.conf"
 link home/.gitconfig  "$HOME/.gitconfig"
+link home/.bashrc     "$HOME/.bashrc"
+link home/.profile    "$HOME/.profile"
+link home/.fzf.zsh    "$HOME/.fzf.zsh"
+link home/.fzf.bash   "$HOME/.fzf.bash"
 
 # ─── Claude Code settings ────────────────────────────────────────────────────
 echo ""

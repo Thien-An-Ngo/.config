@@ -41,3 +41,9 @@ home/.env.*
 home/.zsh_history
 home/.bash_history
 home/.zshrc.local
+
+# ─── Composer (auth.json holds tokens; config is empty) ──────────────────────
+composer/
+
+# ─── Container runtime state ─────────────────────────────────────────────────
+cni/
